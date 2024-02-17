@@ -1,52 +1,75 @@
-# TOMATO - Food Ordering Website
+# 🍽️ speedyspoon
 
-This repository hosts the source code for TOMATO, a dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.
+This project is a full-featured web application designed to deliver a seamless experience for both users and administrators. It combines modern authentication, secure transactions, and efficient management tools into a clean and user-friendly interface.
 
-## Demo
+---
 
-- User Panel: [https://food-delivery-frontend-s2l9.onrender.com/](https://food-delivery-frontend-s2l9.onrender.com/)
-- Admin Panel: [https://food-delivery-admin-wrme.onrender.com/](https://food-delivery-admin-wrme.onrender.com/)
+## 🚀 Features
 
-## Features
+### 👤 User Panel
 
-- User Panel
-- Admin Panel
-- JWT Authentication
-- Password Hashing with Bcrypt
-- Stripe Payment Integration
-- Login/Signup
-- Logout
-- Add to Cart
-- Place Order
-- Order Management
-- Products Management
-- Filter Food Products
-- Login/Signup
-- Authenticated APIs
-- REST APIs
-- Role-Based Identification
-- Beautiful Alerts
+* User registration and login system
+* Secure authentication with JWT
+* Logout functionality
+* Add products to cart
+* Place orders
+* Filter and browse food products
 
-## Screenshots
+---
 
-![Hero](https://i.ibb.co/59cwY75/food-hero.png)
-- Hero Section
+### 🛠️ Admin Panel
 
-![Products](https://i.ibb.co/JnNQPyQ/food-products.png)
-- Products Section
+* Manage products efficiently
+* Oversee and process orders
+* Role-based access control for secure administration
 
-![Cart](https://i.ibb.co/t2LrQ8p/food-cart.png)
-- Cart Page
+---
 
-![Login](https://i.ibb.co/s6PgwkZ/food-login.png)
-- Login Popup
+### 🔐 Authentication & Security
+
+* JWT-based authentication system
+* Password hashing using Bcrypt
+* Role-based identification
+* Fully authenticated API endpoints
+
+---
+
+### 💳 Payments
+
+* Integrated Stripe payment system
+* Secure and reliable transaction handling
+
+---
+
+### 📡 API & Backend
+
+* RESTful API architecture
+* Structured and scalable backend
+* Secure data handling and communication
+
+---
+
+## ✨ Highlights
+
+* Clean and modern user experience
+* Scalable architecture for future enhancements
+* Secure by design with industry-standard practices
+
+---
+
+## 📌 Notes
+
+This project is built with a focus on performance, security, and usability, making it a strong foundation for production-ready applications.
+
+---
+
 
 ## Run Locally
 
 Clone the project
 
 ```bash
-    git clone https://github.com/Mshandev/Food-Delivery
+    git clone https://github.com/MustafaNova2/speedyspoon
 ```
 Go to the project directory
 
@@ -116,15 +139,5 @@ Start the Backend server
 * [JWT-Authentication](https://jwt.io/introduction)
 * [Multer](https://www.npmjs.com/package/multer)
 
-## Deployment
 
-The application is deployed on Render.
-
-## Contributing
-
-Contributions are always welcome!
-Just raise an issue, and we will discuss it.
-
-## Feedback
-
-If you have any feedback, please reach out to me [here](https://www.linkedin.com/in/muhammad-shan-full-stack-developer/)
+Thats it! Have Fun!
