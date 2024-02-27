@@ -1,10 +1,14 @@
-# 🍽️ speedyspoon
+# 🍽️ SPEEDYSPOON 
+
 
 This project is a full-featured web application designed to deliver a seamless experience for both users and administrators. It combines modern authentication, secure transactions, and efficient management tools into a clean and user-friendly interface.
+
 
 ---
 
 ## 🚀 Features
+
+
 
 ### 👤 User Panel
 
@@ -140,4 +144,3 @@ Start the Backend server
 * [Multer](https://www.npmjs.com/package/multer)
 
 
-Thats it! Have Fun!
